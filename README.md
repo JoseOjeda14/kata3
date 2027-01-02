@@ -37,3 +37,6 @@ En esta tercera kata he desarrollado una aplicación en Java que consume un *web
 1. Abrir el proyecto en **IntelliJ IDEA**.
 2. Dejar que **Maven** descargue la dependencia de Gson (`pom.xml`).
 3. Ejecutar `Main.java`. Cada vez que se ejecute, se mostrarán 10 usuarios distintos en consola con su nombre completo, género y fecha de nacimiento.
+
+## Vídeo 
+Enlace al vídeo de la kata 3: https://youtu.be/3v2PxQUEKec
